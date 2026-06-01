@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Rafiya 🤍</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ffeef5,#ffffff);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+}
+
+.box{
+padding:30px;
+max-width:500px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:25px;
+font-size:18px;
+cursor:pointer;
+}
+
+#letter{
+display:none;
+margin-top:20px;
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>🌷 Dr. Rafiya 🌷</h1>
+
+<p>Best of luck for NEET 🤍</p>
+
+<button onclick="showLetter()">Open Surprise 🎈</button>
+
+<div id="letter">
+
+<h2>Assalamualaikum</h2>
+
+<p>
+I just wanted to say something from the heart.
+</p>
+
+<p>
+If I have ever said or done anything that hurt you or made you uncomfortable,
+I am truly sorry.
+</p>
+
+<p>
+Before NEET, we used to talk more often and I genuinely appreciated those conversations.
+Lately things feel quieter and sometimes I wonder if I did something wrong.
+</p>
+
+<p>
+Maybe I am overthinking, but I wanted to be honest.
+There was a time when I could easily share my thoughts and worries with you.
+Now I often stop myself because I don't want to bother you.
+</p>
+
+<p>
+I am not expecting anything in return.
+I simply wanted to apologize if I ever hurt you unknowingly.
+</p>
+
+<p>
+May Allah bless you with success in NEET and every happiness in life.
+</p>
+
+<p>🤍</p>
+
+</div>
+
+</div>
+
+<script>
+function showLetter(){
+document.getElementById("letter").style.display="block";
+}
+</script>
+
+</body>
+</html>
